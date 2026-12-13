@@ -176,12 +176,16 @@ h1, h2, h3, p { margin: 0; }
 }
 .hero__text .subhead { max-width: 30ch; margin: var(--space-4) 0 var(--space-5); }
 .hero__photo { margin: 0 0 calc(var(--space-8) * -1); position: relative; z-index: 2; }
-.hero__photo .placeholder {
+.hero__img {
+  width: 100%;
+  height: auto;
   aspect-ratio: 4 / 5;
+  object-fit: cover;
+  background: var(--color-white);
   transform: rotate(4deg);
   transition: transform .3s;
 }
-.hero__photo:hover .placeholder { transform: rotate(3deg); }
+.hero__photo:hover .hero__img { transform: rotate(3deg); }
 
 /* ---------- Marquee ---------- */
 .marquee { padding: 0; height: 44px; overflow: hidden; display: flex; align-items: center; }
@@ -321,7 +325,7 @@ h1, h2, h3, p { margin: 0; }
 
   .hero__inner { grid-template-columns: 1fr; padding-top: var(--space-6); gap: var(--space-6); }
   .hero__photo { max-width: 420px; width: 88%; justify-self: center; margin-bottom: calc(var(--space-6) * -1); }
-  .hero__photo .placeholder { transform: rotate(3deg); }
+  .hero__img { transform: rotate(3deg); }
 
   .split { grid-template-columns: 1fr; }
   .split__panel { min-height: 0; }
@@ -350,7 +354,7 @@ h1, h2, h3, p { margin: 0; }
   html { scroll-behavior: auto; }
   .marquee__track { animation: none; }
   .btn, .btn:hover, .btn:active,
-  .hero__photo .placeholder, .hero__photo:hover .placeholder { transform: none; transition: none; }
+  .hero__img, .hero__photo:hover .hero__img { transform: none; transition: none; }
   .order-count__num.bump { animation: none; }
   .nav__links { transition: none !important; }
 }
