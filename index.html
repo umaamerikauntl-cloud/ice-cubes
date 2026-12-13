@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ice Cubes shop | Ice from Timor-Leste</title>
+  <meta name="description" content="Ice Cubes shop makes and sells clean ice cubes in Timor-Leste. Bags for homes, events, restaurants and fishing boats.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="page">
+
+    <!-- 1. Navbar / header + 2. Hero -->
+    <header class="hero band band--red" id="top">
+      <nav class="nav" aria-label="Main">
+        <a class="logo" href="#top" aria-label="Ice Cubes shop, back to top">
+          <svg class="logo__mark" viewBox="0 0 48 48" aria-hidden="true">
+            <path d="M24 4 42 14v20L24 44 6 34V14Z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>
+            <path d="M6 14l18 10 18-10M24 24v20" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>
+          </svg>
+          <span class="logo__text">Ice Cubes</span>
+        </a>
+
+        <ul class="nav__links" id="nav-links">
+          <li><a href="#about">Our story</a></li>
+          <li><a href="#products">Products</a></li>
+          <li><a href="#why">Why us</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li class="nav__mobile-only"><a class="btn btn--inverse" href="#contact">Order ice</a></li>
+        </ul>
+
+        <div class="nav__right">
+          <a class="order-count" href="#contact" aria-label="Items in your order">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14l-1.5 12h-11Z M9 7V5a3 3 0 0 1 6 0v2" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+            <span class="order-count__num" id="order-count">0</span>
+          </a>
+          <a class="btn btn--inverse nav__cta" href="#contact">Order ice</a>
+          <button class="nav__toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </nav>
+
+      <div class="hero__inner">
+        <div class="hero__text">
+          <h1 class="display-xl">Clean ice,<br>made in<br>Timor-Leste</h1>
+          <p class="subhead">Bagged ice cubes for homes, shops, events and boats. Delivered cold across Dili.</p>
+          <a class="btn btn--inverse" href="#products">See our ice</a>
+        </div>
+        <figure class="hero__photo">
+          <div class="placeholder placeholder--photo" role="img" aria-label="Placeholder photo: a bag of ice cubes on a counter">
+            <span>Placeholder photo<br>Bag of ice cubes</span>
+          </div>
+        </figure>
+      </div>
+    </header>
+
+    <!-- Marquee -->
+    <div class="marquee band band--white" aria-label="Ice Cubes shop highlights">
+      <div class="marquee__track">
+        <ul class="marquee__group">
+          <li>Filtered water</li><li>Made daily</li><li>Delivered cold</li><li>Bags from 2 kg</li><li>Bulk orders welcome</li><li>Made in Timor-Leste</li>
+        </ul>
+        <ul class="marquee__group" aria-hidden="true">
+          <li>Filtered water</li><li>Made daily</li><li>Delivered cold</li><li>Bags from 2 kg</li><li>Bulk orders welcome</li><li>Made in Timor-Leste</li>
+        </ul>
+      </div>
+    </div>
+
+    <main id="main">
+
+      <!-- 3. About us / our story -->
+      <section class="split" id="about" aria-labelledby="about-title">
+        <div class="split__panel split__panel--maroon">
+          <span class="deco deco--left" aria-hidden="true">Cold</span>
+          <span class="deco deco--right" aria-hidden="true">Clear</span>
+          <svg class="cube-art" viewBox="0 0 200 200" role="img" aria-label="Illustration of an ice cube">
+            <path d="M100 20 170 58v84l-70 38-70-38V58Z" fill="#F4E8DB"/>
+            <path d="M100 96 170 58v84l-70 38Z" fill="#E3D2C1"/>
+            <path d="M100 96 30 58v84l70 38Z" fill="#FFFFFF"/>
+            <path d="M100 20 170 58 100 96 30 58Z" fill="#F4E8DB"/>
+            <path d="M58 70l20 10M120 52l18 9" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="split__panel split__panel--cream">
+          <div class="split__content">
+            <p class="label">Our story</p>
+            <h2 class="display-l" id="about-title">Started<br>in Dili to<br>keep things<br>cold</h2>
+            <p>Placeholder copy. Ice Cubes shop started as a small family business making ice for neighbours and market stalls. Today we freeze filtered water in a clean facility and deliver bags of ice around the city.</p>
+            <p>Replace this paragraph with the real founding story, year and location.</p>
+            <a class="btn btn--primary" href="#contact">Talk to us</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Ice cubes collection / products -->
+      <section class="products band band--white" id="products" aria-labelledby="products-title">
+        <div class="container">
+          <div class="section-head">
+            <p class="label">Products</p>
+            <h2 class="display-l" id="products-title">Our ice</h2>
+            <p>Prices are placeholders. Add each product to your order, then send it from the contact form below.</p>
+          </div>
+
+          <ul class="product-grid">
+            <li class="product">
+              <div class="product__img placeholder placeholder--product" role="img" aria-label="Placeholder image: classic ice cubes">
+                <span>Product photo</span>
+              </div>
+              <h3 class="product__name">Classic cubes</h3>
+              <p class="product__desc">Regular cubes for drinks and coolers. Our everyday bag.</p>
+              <p class="product__meta">2 kg bag &middot; <span class="product__price">Price TBC</span></p>
+              <button class="add-btn" type="button" data-product="Classic cubes, 2 kg">Add to order +</button>
+            </li>
+            <li class="product">
+              <div class="product__img placeholder placeholder--product" role="img" aria-label="Placeholder image: large bag of ice cubes">
+                <span>Product photo</span>
+              </div>
+              <h3 class="product__name">Party bag</h3>
+              <p class="product__desc">The same cubes in a bigger bag for events, weddings and parties.</p>
+              <p class="product__meta">5 kg bag &middot; <span class="product__price">Price TBC</span></p>
+              <button class="add-btn" type="button" data-product="Party bag, 5 kg">Add to order +</button>
+            </li>
+            <li class="product">
+              <div class="product__img placeholder placeholder--product" role="img" aria-label="Placeholder image: crushed ice">
+                <span>Product photo</span>
+              </div>
+              <h3 class="product__name">Crushed ice</h3>
+              <p class="product__desc">Small pieces for juice stalls, cocktails and displaying fresh fish.</p>
+              <p class="product__meta">3 kg bag &middot; <span class="product__price">Price TBC</span></p>
+              <button class="add-btn" type="button" data-product="Crushed ice, 3 kg">Add to order +</button>
+            </li>
+            <li class="product">
+              <div class="product__img placeholder placeholder--product" role="img" aria-label="Placeholder image: block of ice">
+                <span>Product photo</span>
+              </div>
+              <h3 class="product__name">Block ice</h3>
+              <p class="product__desc">Solid blocks that melt slowly. Good for fishing boats and long trips.</p>
+              <p class="product__meta">10 kg block &middot; <span class="product__price">Price TBC</span></p>
+              <button class="add-btn" type="button" data-product="Block ice, 10 kg">Add to order +</button>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 5. Why choose us -->
+      <section class="why band band--maroon" id="why" aria-labelledby="why-title">
+        <div class="container">
+          <div class="section-head section-head--light">
+            <p class="label">Why choose us</p>
+            <h2 class="display-l" id="why-title">Why buy<br>from us</h2>
+          </div>
+          <ol class="why-grid">
+            <li class="why-item">
+              <span class="why-item__num" aria-hidden="true">01</span>
+              <h3 class="subhead">Filtered water</h3>
+              <p>Every batch starts with filtered water. Placeholder: add your filtering method here.</p>
+            </li>
+            <li class="why-item">
+              <span class="why-item__num" aria-hidden="true">02</span>
+              <h3 class="subhead">Made every day</h3>
+              <p>We freeze fresh stock daily, so the ice you get is hard and clear.</p>
+            </li>
+            <li class="why-item">
+              <span class="why-item__num" aria-hidden="true">03</span>
+              <h3 class="subhead">Fast delivery</h3>
+              <p>Insulated delivery around Dili. Placeholder: add delivery hours and areas.</p>
+            </li>
+            <li class="why-item">
+              <span class="why-item__num" aria-hidden="true">04</span>
+              <h3 class="subhead">Bulk prices</h3>
+              <p>Lower prices for restaurants, shops and regular orders. Ask for a quote.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- 6. Contact / call to action -->
+      <section class="split split--cta" id="contact" aria-labelledby="contact-title">
+        <div class="split__panel split__panel--red">
+          <div class="split__content">
+            <p class="label">Contact</p>
+            <h2 class="display-l" id="contact-title">Need ice<br>today?</h2>
+            <p>Send your order and we will reply to confirm the price and delivery time.</p>
+
+            <form class="order-form" id="order-form" novalidate>
+              <div class="field">
+                <label for="name">Name</label>
+                <input id="name" name="name" type="text" autocomplete="name" required>
+              </div>
+              <div class="field">
+                <label for="phone">Phone or WhatsApp</label>
+                <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+670" required>
+              </div>
+              <div class="field">
+                <label for="order">Your order</label>
+                <textarea id="order" name="order" rows="4" placeholder="Example: 3 x Classic cubes, 2 kg" required></textarea>
+              </div>
+              <button class="btn btn--inverse" type="submit">Send order</button>
+              <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+        <div class="split__panel split__panel--info">
+          <div class="placeholder placeholder--full" role="img" aria-label="Placeholder photo: Ice Cubes shop storefront">
+            <span>Placeholder photo<br>Shop or delivery van</span>
+          </div>
+          <dl class="contact-list">
+            <div><dt>Phone</dt><dd>+670 0000 0000 (placeholder)</dd></div>
+            <div><dt>Email</dt><dd>hello@example.com (placeholder)</dd></div>
+            <div><dt>Address</dt><dd>Street name, Dili, Timor-Leste (placeholder)</dd></div>
+            <div><dt>Hours</dt><dd>Mon to Sat, 7:00 to 18:00 (placeholder)</dd></div>
+          </dl>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 7. Footer -->
+    <footer class="footer band band--maroon-dark">
+      <div class="container footer__inner">
+        <div class="footer__brand">
+          <a class="logo" href="#top">
+            <svg class="logo__mark" viewBox="0 0 48 48" aria-hidden="true">
+              <path d="M24 4 42 14v20L24 44 6 34V14Z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>
+              <path d="M6 14l18 10 18-10M24 24v20" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>
+            </svg>
+            <span class="logo__text">Ice Cubes</span>
+          </a>
+          <p>Ice cubes made in Timor-Leste.</p>
+        </div>
+        <div class="footer__col">
+          <h3 class="label">Site</h3>
+          <ul>
+            <li><a href="#about">Our story</a></li>
+            <li><a href="#products">Products</a></li>
+            <li><a href="#why">Why us</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h3 class="label">Follow</h3>
+          <ul>
+            <li><a href="#">Facebook (add link)</a></li>
+            <li><a href="#">Instagram (add link)</a></li>
+            <li><a href="#">WhatsApp (add link)</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="container footer__bottom">
+        <p>&copy; <span id="year">2026</span> Ice Cubes shop. All rights reserved.</p>
+        <a href="#top">Back to top</a>
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
