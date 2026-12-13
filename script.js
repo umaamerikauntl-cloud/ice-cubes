@@ -86,8 +86,13 @@
       return;
     }
 
-    // TODO: connect to email, WhatsApp or a form service.
-    status.textContent = 'Thanks, ' + document.getElementById('name').value.trim() + '. This is a demo form, so nothing was sent yet.';
+    // Open WhatsApp with the order filled in
+    const text = 'Hello Ice Cubes shop, I would like to order:\n' +
+      orderField.value.trim() +
+      '\n\nName: ' + document.getElementById('name').value.trim() +
+      '\nPhone: ' + document.getElementById('phone').value.trim();
+    window.open('https://wa.me/67075717580?text=' + encodeURIComponent(text), '_blank', 'noopener');
+    status.textContent = 'WhatsApp is opening with your order. Press send there to finish.';
     form.reset();
     Object.keys(order).forEach(function (k) { delete order[k]; });
     countEl.textContent = '0';
@@ -96,6 +101,32 @@
       btn.classList.remove('is-added');
     });
   });
+
+  // Animations: cards and blocks move in on load and on scroll
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const items = document.querySelectorAll('.reveal');
+
+  // Stagger items that sit in the same grid
+  document.querySelectorAll('.product-grid, .why-grid').forEach(function (grid) {
+    grid.querySelectorAll('.reveal').forEach(function (el, i) {
+      el.style.setProperty('--delay', (i * 0.12) + 's');
+    });
+  });
+
+  if (reduce || !('IntersectionObserver' in window)) {
+    items.forEach(function (el) { el.classList.add('is-visible'); });
+  } else {
+    document.documentElement.classList.add('js-anim');
+    const io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
+    items.forEach(function (el) { io.observe(el); });
+  }
 
   // Footer year
   document.getElementById('year').textContent = new Date().getFullYear();
