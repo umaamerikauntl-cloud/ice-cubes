@@ -1,6 +1,6 @@
 # Design system
 
-Derived from a reference homepage: a red and cream food-brand layout with condensed uppercase display type, solid color blocks, pill buttons with an offset shadow, a scrolling text strip, a tilted photo, and a press logo row.
+Derived from a reference homepage: a blue and cream food-brand layout with condensed uppercase display type, solid color blocks, pill buttons with an offset shadow, a scrolling text strip, a tilted photo, and a press logo row.
 
 Hex values were sampled from the reference image and rounded. Check them against the final brand assets before shipping.
 
@@ -10,7 +10,7 @@ Hex values were sampled from the reference image and rounded. Check them against
 
 - Use solid color blocks. No gradients, no glass effects, no thin borders between sections.
 - Let display type do the work. Headlines are big, tight and uppercase.
-- Keep the palette small: red, maroon, cream, white, one dark text color.
+- Keep the palette small: blue, navy, cream, white, one dark text color.
 - Add energy with a few moves only: the tilted photo, the vertical stacked words, the marquee, the offset button shadow.
 - Body copy stays small and quiet so the headlines stand out.
 
@@ -22,12 +22,12 @@ Hex values were sampled from the reference image and rounded. Check them against
 
 | Token | Hex | Use |
 |---|---|---|
-| `color-primary` | `#D9443A` | Hero and section backgrounds, headings on cream, buttons |
-| `color-primary-dark` | `#C2252A` | Oversized decorative words on maroon |
-| `color-maroon` | `#772821` | Dark feature panels |
-| `color-shadow` | `#8A2E25` | Offset shadow under red buttons |
-| `color-cream` | `#F4E8DB` | Page background, text on red, light panels |
-| `color-cream-shadow` | `#B98C84` | Offset shadow under cream buttons on red |
+| `color-primary` | `#1F5FBF` | Hero and section backgrounds, headings on cream, buttons |
+| `color-primary-dark` | `#1A4E9E` | Oversized decorative words on navy |
+| `color-maroon` | `#0E2A4F` | Dark feature panels |
+| `color-shadow` | `#123A6E` | Offset shadow under blue buttons |
+| `color-cream` | `#F4E8DB` | Page background, text on blue, light panels |
+| `color-cream-shadow` | `#8FA6C4` | Offset shadow under cream buttons on blue |
 | `color-white` | `#FFFFFF` | Marquee strip, press logo strip |
 | `color-ink` | `#231F1C` | Body copy on cream or white |
 
@@ -37,13 +37,13 @@ Hex values were sampled from the reference image and rounded. Check them against
 |---|---|---|
 | `color-primary` | `color-cream` | Cream button |
 | `color-maroon` | `color-primary-dark` (display only) | Product image |
-| `color-cream` | `color-primary` for headings, `color-ink` for body | Red button |
-| `color-white` | `color-primary` | Press logos in red |
+| `color-cream` | `color-primary` for headings, `color-ink` for body | Blue button |
+| `color-white` | `color-primary` | Press logos in blue |
 
 ### Rules
 
 - Never put body-size `color-primary` text on `color-maroon`. The contrast is too low. Only use it there for decorative words at 120px or larger.
-- Cream on red passes contrast for headlines and nav labels. For small body text on red, use cream at 16px or larger and weight 500 or more.
+- Cream on blue passes contrast for headlines and nav labels. For small body text on blue, use cream at 16px or larger and weight 500 or more.
 - Do not add new hues. If a state needs a color (error, success), take it from the existing palette or tint it.
 
 ---
@@ -144,7 +144,7 @@ Pill shape with a hard offset shadow below.
 | Variant | Background | Text | Shadow |
 |---|---|---|---|
 | Primary | `color-primary` | `color-cream` | `color-shadow` |
-| Inverse (on red) | `color-cream` | `color-primary` | `color-cream-shadow` |
+| Inverse (on blue) | `color-cream` | `color-primary` | `color-cream-shadow` |
 
 - Padding: 14px 28px. Height: about 48px.
 - Text: `type-button`.
@@ -186,7 +186,7 @@ Pill shape with a hard offset shadow below.
 - Left: `color-maroon` panel. A product image sits centered. Two oversized words in `type-display-deco`, `color-primary-dark`, are rotated 90° and placed on either side of the product, partly behind it.
 - Right: `color-cream` panel. `type-display-l` headline in `color-primary`, a short paragraph in `type-body`, `color-ink`, then a primary button.
 - Content on the right is vertically centered.
-- Mobile: maroon panel on top at a fixed height of about 480px, decorative words scaled down.
+- Mobile: navy panel on top at a fixed height of about 480px, decorative words scaled down.
 
 ### Press logo strip
 
@@ -235,12 +235,12 @@ Not shown in the reference. Suggested: `color-maroon` background, cream text, `t
 ```css
 :root {
   /* color */
-  --color-primary: #D9443A;
-  --color-primary-dark: #C2252A;
-  --color-maroon: #772821;
-  --color-shadow: #8A2E25;
+  --color-primary: #1F5FBF;
+  --color-primary-dark: #1A4E9E;
+  --color-maroon: #0E2A4F;
+  --color-shadow: #123A6E;
   --color-cream: #F4E8DB;
-  --color-cream-shadow: #B98C84;
+  --color-cream-shadow: #8FA6C4;
   --color-white: #FFFFFF;
   --color-ink: #231F1C;
 
@@ -263,7 +263,7 @@ Not shown in the reference. Suggested: `color-maroon` background, cream text, `t
 
 ## Usage rules
 
-- One red-background section in a row at most. Alternate red, white, cream and maroon.
+- One blue-background section in a row at most. Alternate blue, white, cream and navy.
 - One primary button per section.
 - Keep body copy to two or three sentences per section.
 - Do not mix in a second display font.
